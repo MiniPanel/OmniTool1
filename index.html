@@ -12,8 +12,11 @@
   box-shadow:0 12px 40px rgba(0,0,0,.5)}
 #omt-move-box h2{margin:0 0 8px;font-size:20px;color:#fff}
 #omt-move-box p{margin:0 0 18px;color:#c9c8d4;font-size:14px;line-height:1.5}
-#omt-move-box .omt-url{display:block;margin:0 0 18px;padding:8px 10px;background:#13121c;border:1px solid #3c3b42;
+#omt-move-box .omt-url{display:block;margin:0 0 14px;padding:8px 10px;background:#13121c;border:1px solid #3c3b42;
   border-radius:8px;color:#bba1ff;font-size:13px;word-break:break-all}
+#omt-move-box .omt-vpn{display:flex;gap:10px;align-items:flex-start;text-align:left;margin:0 0 18px;padding:10px 12px;
+  background:#2a2418;border:1px solid #c9962e;border-radius:8px;color:#ffd98a;font-size:13px;line-height:1.45}
+#omt-move-box .omt-vpn b{color:#fff}
 #omt-move-box .omt-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 #omt-move-box a.omt-go{background:linear-gradient(100deg,#ed4868,#ff9462);color:#fff;text-decoration:none;
   padding:10px 18px;border-radius:8px;font-weight:700}
@@ -26,6 +29,10 @@
     <h2 id="omt-move-title">📢 OmniTool has moved</h2>
     <p>This version is no longer updated. Please use the new OmniTool link going further.</p>
     <span class="omt-url">https://pages.github.azc.ext.hp.com/srijeeth-a/Omni_Tool/</span>
+    <div class="omt-vpn">
+      <span>🔒</span>
+      <span><b>Connect to GlobalProtect first.</b> The new OmniTool opens only when you are connected to the HP network through GlobalProtect VPN. If the page doesn't load, connect to GlobalProtect and refresh.</span>
+    </div>
     <div class="omt-btns">
       <a class="omt-go" href="https://pages.github.azc.ext.hp.com/srijeeth-a/Omni_Tool/" target="_blank" rel="noopener">Open new OmniTool</a>
       <button type="button" id="omt-move-close">Close</button>
@@ -37,7 +44,7 @@
 (function(){
   var bar=document.createElement('div');
   bar.id='omt-move-bar';
-  bar.innerHTML='⚠️ Please use the new OmniTool going further: '+
+  bar.innerHTML='⚠️ Please use the new OmniTool going further (connect to GlobalProtect first): '+
     '<a href="https://pages.github.azc.ext.hp.com/srijeeth-a/Omni_Tool/" target="_blank" rel="noopener">Open new OmniTool →</a>';
   document.body.insertBefore(bar,document.body.firstChild);
   var ov=document.getElementById('omt-move-overlay');
